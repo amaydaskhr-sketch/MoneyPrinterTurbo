@@ -1,0 +1,7 @@
+# large / regenerable artefacts (kept locally, not in git)
+build/
+tts_models/
+output/*.mp4
+audio/voice_samples/
+audio/*.m4a
+audio/*/*.m4a

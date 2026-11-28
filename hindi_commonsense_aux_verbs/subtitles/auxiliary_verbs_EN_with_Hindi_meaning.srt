@@ -1,0 +1,526 @@
+1
+00:00:00,900 --> 00:00:03,816
+Look at this sentence. She reading a book.
+
+2
+00:00:04,416 --> 00:00:08,484
+Something feels wrong, doesn't it? One tiny word is missing.
+
+3
+00:00:08,884 --> 00:00:15,277
+इस वाक्य में एक छोटा सा शब्द गायब है, और वही पूरे वाक्य को सही बनाता है।
+
+4
+00:00:15,777 --> 00:00:20,613
+Add the word “is”, and the sentence comes alive. She is reading a book.
+वह किताब पढ़ रही है।
+
+5
+00:00:21,113 --> 00:00:25,736
+That tiny helper has a name. It is called an auxiliary verb.
+Auxiliary verb = सहायक क्रिया
+
+6
+00:00:26,136 --> 00:00:35,473
+आज हम सीखेंगे कि auxiliary verb क्या होती है, यह इतनी ज़रूरी क्यों है, और इसे सही तरीके से कैसे इस्तेमाल करना है।
+
+7
+00:00:35,873 --> 00:00:39,984
+Watch till the end, because a practice test is waiting for you.
+
+8
+00:00:41,384 --> 00:00:48,503
+Hello friends, and welcome to Hindi Commonsense. Here, English becomes simple, clear and practical.
+नमस्ते दोस्तों, Hindi Commonsense में आपका स्वागत है।
+
+9
+00:00:48,903 --> 00:00:54,421
+अगर आप इंग्लिश बोलते समय अटक जाते हैं, तो यह वीडियो आपके लिए है।
+
+10
+00:00:54,821 --> 00:00:56,969
+Here is our plan for today.
+
+11
+00:00:57,219 --> 00:00:59,986
+One. What is an auxiliary verb?
+
+12
+00:01:00,236 --> 00:01:03,088
+Two. The three families of helping verbs.
+
+13
+00:01:03,338 --> 00:01:05,977
+Three. Four powerful jobs they do.
+
+14
+00:01:06,227 --> 00:01:10,423
+Four. Common mistakes to avoid. And five. Practice time!
+
+15
+00:01:11,823 --> 00:01:17,256
+Let us start with the basics. A verb is an action word. Eat, read, play, write.
+Verb यानी क्रिया — खाना, पढ़ना, खेलना, लिखना।
+
+16
+00:01:17,656 --> 00:01:23,559
+वाक्य में जो असली काम बताता है, उसे main verb यानी मुख्य क्रिया कहते हैं।
+
+17
+00:01:23,959 --> 00:01:28,965
+Now, auxiliary means helper. An auxiliary verb helps the main verb.
+Auxiliary = मददगार
+
+18
+00:01:29,315 --> 00:01:33,149
+इसे सहायक क्रिया या helping verb भी कहते हैं।
+
+19
+00:01:33,649 --> 00:01:39,551
+She is reading a book. “Reading” is the main verb. “Is” is the helper.
+वह किताब पढ़ रही है।
+
+20
+00:01:39,951 --> 00:01:46,110
+यहाँ reading असली काम बता रहा है, और is बता रहा है कि काम अभी हो रहा है।
+
+21
+00:01:46,510 --> 00:01:49,959
+Two more examples. They have finished. We do not know.
+वे खत्म कर चुके हैं। हमें नहीं पता।
+
+22
+00:01:50,459 --> 00:01:55,082
+Think of cricket. The batter scores the runs. That is the main verb.
+
+23
+00:01:55,432 --> 00:02:03,127
+But the umpire decides the rules. Is it out? Is it a four? Is it a no-ball? That is the auxiliary verb.
+
+24
+00:02:03,527 --> 00:02:12,139
+बैटर रन बनाता है, लेकिन अंपायर तय करता है कि खेल के नियम क्या हैं। Auxiliary verb वाक्य का अंपायर है।
+
+25
+00:02:12,539 --> 00:02:18,143
+So remember. The main verb gives the meaning. The auxiliary verb gives the structure.
+Main verb = अर्थ · Auxiliary verb = ढाँचा
+
+26
+00:02:19,543 --> 00:02:24,485
+Here is a secret. You already use helping verbs every day, in Hindi!
+आप रोज़ हिंदी में भी helping verbs इस्तेमाल करते हैं!
+
+27
+00:02:24,985 --> 00:02:31,421
+जैसे, मैं पढ़ रहा हूँ। इसमें, रहा हूँ, वही काम करता है जो इंग्लिश में am करता है।
+
+28
+00:02:31,821 --> 00:02:33,137
+I am reading.
+मैं पढ़ रहा हूँ।
+
+29
+00:02:33,637 --> 00:02:37,215
+वह जा चुका है  =  He has gone.
+चुका है = has + 3rd form
+
+30
+00:02:37,715 --> 00:02:44,279
+क्या तुम चाय पीते हो?  =  Do you drink tea?
+
+31
+00:02:44,779 --> 00:02:51,236
+मैं चाय नहीं पीता  =  I do not drink tea.
+
+32
+00:02:51,736 --> 00:03:00,689
+यानी जो काम हिंदी में छोटे शब्द करते हैं, वही काम इंग्लिश में auxiliary verbs करते हैं। बस जगह अलग होती है।
+
+33
+00:03:01,089 --> 00:03:05,605
+So you are not starting from zero. You already understand the idea.
+आप शून्य से शुरू नहीं कर रहे हैं।
+
+34
+00:03:07,005 --> 00:03:12,332
+Now let us meet the helpers. Good news. There are only three families to remember.
+सिर्फ़ तीन परिवार याद रखने हैं।
+
+35
+00:03:12,832 --> 00:03:16,772
+The BE family. Am, is, are, was, were, be, been, being.
+
+36
+00:03:17,172 --> 00:03:22,328
+बी फैमिली का मतलब है होना। मैं हूँ, वह है, वे हैं, वह था, वे थे।
+
+37
+00:03:22,728 --> 00:03:27,479
+The rule is simple. I am. You are. He, she, it is. We and they are.
+मैं हूँ · तुम हो · वह है · हम/वे हैं
+
+38
+00:03:27,879 --> 00:03:31,669
+In the past. I was. He, she, it was. You, we and they were.
+मैं था · वह था · तुम/हम/वे थे
+
+39
+00:03:32,069 --> 00:03:35,924
+Examples. I am a teacher. She is happy. They were late.
+मैं शिक्षक हूँ। वह खुश है। वे देर से थे।
+
+40
+00:03:36,524 --> 00:03:39,333
+Next, the DO family. Do, does, did.
+
+41
+00:03:39,733 --> 00:03:48,900
+डू फैमिली से हम सवाल और negative बनाते हैं। Do, I, you, we, they के साथ। Does, he, she, it के साथ। और did, past के लिए।
+
+42
+00:03:49,300 --> 00:03:53,347
+Examples. Do you like tea? She does not know. Did he call you?
+क्या तुम्हें चाय पसंद है? वह नहीं जानती। क्या उसने तुम्हें फ़ोन किया?
+
+43
+00:03:53,947 --> 00:03:56,628
+And the HAVE family. Have, has, had.
+
+44
+00:03:57,028 --> 00:04:06,301
+हैव फैमिली का मतलब है, पास होना, या काम पूरा हो चुका है। Have, I, you, we, they के साथ, और has, he, she, it के साथ।
+
+45
+00:04:06,701 --> 00:04:10,961
+Examples. I have a bike. He has finished his work. They had left.
+मेरे पास बाइक है। उसने काम पूरा कर लिया है। वे जा चुके थे।
+
+46
+00:04:11,561 --> 00:04:15,800
+Be, do, have. Three families. That is all you need to start.
+
+47
+00:04:16,150 --> 00:04:23,546
+Bonus. There is a fourth group called modal verbs, like can, will and must. We will cover them in our next video.
+Modal verbs अगले वीडियो में।
+
+48
+00:04:24,946 --> 00:04:32,406
+Now the most important part. Why are auxiliary verbs so important? Because they do four powerful jobs.
+Auxiliary verbs चार ज़रूरी काम करती हैं।
+
+49
+00:04:33,006 --> 00:04:37,501
+Job number one. They show time. Past, present or future.
+
+50
+00:04:37,901 --> 00:04:41,435
+Listen. I was eating. I am eating. I will eat.
+मैं खा रहा था · मैं खा रहा हूँ · मैं खाऊँगा
+
+51
+00:04:41,935 --> 00:04:47,091
+देखिए, eat वही है, लेकिन सिर्फ़ helper बदलने से समय बदल गया।
+
+52
+00:04:47,491 --> 00:04:56,295
+Be + verb-ing = happening now. Have + 3rd form = already done.
+
+53
+00:04:56,695 --> 00:04:58,929
+She is reading. He has eaten.
+वह पढ़ रही है। उसने खा लिया है।
+
+54
+00:04:59,629 --> 00:05:02,374
+Job number two. They make questions.
+
+55
+00:05:02,774 --> 00:05:06,821
+The rule is easy. The helper jumps in front of the subject.
+Helper, subject के आगे कूद जाता है।
+
+56
+00:05:07,221 --> 00:05:10,009
+You are ready, becomes, Are you ready?
+क्या तुम तैयार हो?
+
+57
+00:05:10,459 --> 00:05:13,417
+They have finished, becomes, Have they finished?
+क्या वे खत्म कर चुके हैं?
+
+58
+00:05:13,917 --> 00:05:20,652
+But what if there is no helper? Then we bring in do, does or did. She likes tea, becomes, Does she like tea?
+क्या उसे चाय पसंद है?
+
+59
+00:05:21,052 --> 00:05:27,808
+ध्यान दीजिए, does के बाद main verb से s हट जाता है। likes नहीं, सिर्फ़ like।
+
+60
+00:05:28,408 --> 00:05:34,460
+Job number three. They make negative sentences. We simply add, not, after the helper.
+
+61
+00:05:34,860 --> 00:05:38,501
+She is not here. We have not eaten. I do not know.
+वह यहाँ नहीं है। हमने खाया नहीं है। मुझे नहीं पता।
+
+62
+00:05:38,901 --> 00:05:46,404
+In daily speech, we shorten them. Is not becomes isn't. Do not becomes don't. Have not becomes haven't.
+
+63
+00:05:46,804 --> 00:05:53,880
+बोलचाल की इंग्लिश में हम इन्हें छोटा कर देते हैं। जैसे don't, isn't और haven't।
+
+64
+00:05:54,480 --> 00:05:59,017
+Job number four. They give short answers, and add emphasis.
+
+65
+00:05:59,417 --> 00:06:06,515
+Do you like cricket? Yes, I do. Notice, we do not repeat the whole sentence. The helper alone is enough.
+क्या तुम्हें क्रिकेट पसंद है? हाँ, पसंद है।
+
+66
+00:06:06,915 --> 00:06:11,089
+Are you coming? No, I am not. Have you eaten? Yes, I have.
+क्या तुम आ रहे हो? नहीं। क्या तुमने खाया? हाँ।
+
+67
+00:06:11,489 --> 00:06:16,496
+And for emphasis. I do love this song! The helper makes the feeling stronger.
+मुझे यह गाना सच में बहुत पसंद है!
+
+68
+00:06:16,896 --> 00:06:23,396
+इसीलिए इन चार कामों के बिना इंग्लिश अधूरी है। समय, सवाल, negative और जवाब।
+
+69
+00:06:24,796 --> 00:06:29,931
+One more important tip. Be, do and have can also work as main verbs.
+Be, do, have कभी-कभी main verb भी होते हैं।
+
+70
+00:06:30,431 --> 00:06:35,224
+Look. She has a car. Here, has is the main verb. It means, owns.
+उसके पास कार है।  (has = main verb)
+
+71
+00:06:35,724 --> 00:06:41,605
+Now look. She has eaten. Here, has is the helper, because another verb, eaten, follows it.
+उसने खा लिया है।  (has = helper)
+
+72
+00:06:42,105 --> 00:06:50,867
+आसान तरीका। अगर उसके बाद कोई दूसरी क्रिया आए, तो वह helper है। अगर कोई दूसरी क्रिया न आए, तो वही main verb है।
+
+73
+00:06:51,367 --> 00:06:58,059
+One more pair. I do my homework. Do is the main verb. But, I do not like homework. Do is the helper.
+मैं होमवर्क करता हूँ।  /  मुझे होमवर्क पसंद नहीं।
+
+74
+00:06:58,559 --> 00:07:03,992
+Remember the trick. Another verb after it? Helper. No other verb? Main verb.
+बाद में दूसरी क्रिया? Helper!
+
+75
+00:07:05,392 --> 00:07:12,788
+Now let us see these helpers in real life. Three small conversations. Spot the helper in every sentence.
+हर वाक्य में helper ढूँढ़िए।
+
+76
+00:07:13,388 --> 00:07:15,472
+Have you eaten breakfast?
+क्या तुमने नाश्ता कर लिया?
+
+77
+00:07:15,822 --> 00:07:18,290
+No, I haven't. I am getting ready.
+नहीं, अभी नहीं। मैं तैयार हो रहा हूँ।
+
+78
+00:07:18,640 --> 00:07:20,809
+Hurry up! The bus is coming.
+जल्दी करो! बस आ रही है।
+
+79
+00:07:21,509 --> 00:07:23,423
+Are you joining the meeting?
+क्या तुम मीटिंग में आ रहे हो?
+
+80
+00:07:23,773 --> 00:07:26,326
+Yes, I am. Does it start at ten?
+हाँ। क्या यह दस बजे शुरू होती है?
+
+81
+00:07:26,676 --> 00:07:29,507
+No, it doesn't. It starts at eleven.
+नहीं। यह ग्यारह बजे शुरू होती है।
+
+82
+00:07:30,207 --> 00:07:32,227
+Do you have this shirt in blue?
+क्या आपके पास यह शर्ट नीले रंग में है?
+
+83
+00:07:32,577 --> 00:07:35,215
+Yes, we do. What size do you wear?
+हाँ, है। आप कौन सा साइज़ पहनते हैं?
+
+84
+00:07:35,565 --> 00:07:37,841
+Medium. Has the price changed?
+मीडियम। क्या कीमत बदल गई है?
+
+85
+00:07:38,191 --> 00:07:39,785
+No, it hasn't.
+नहीं, नहीं बदली।
+
+86
+00:07:40,385 --> 00:07:45,903
+देखा आपने? रोज़मर्रा की बातचीत में हर जगह auxiliary verbs हैं।
+
+87
+00:07:47,303 --> 00:07:51,606
+Now let us fix five common mistakes that many learners make.
+
+88
+00:07:52,106 --> 00:07:58,329
+Mistake one. She don't like tea. Wrong. With he, she and it, we use doesn't. She doesn't like tea.
+वह चाय पसंद नहीं करती।
+
+89
+00:07:58,829 --> 00:08:05,201
+Mistake two. Does she likes tea? Wrong. After does, the main verb stays simple. Does she like tea?
+क्या उसे चाय पसंद है?
+
+90
+00:08:05,701 --> 00:08:09,385
+Mistake three. He have a car. Wrong. He has a car.
+उसके पास कार है।
+
+91
+00:08:09,885 --> 00:08:13,227
+Mistake four. They was late. Wrong. They were late.
+वे देर से थे।
+
+92
+00:08:13,727 --> 00:08:19,907
+Mistake five. I am go to school. Wrong. Say, I go to school, or, I am going to school.
+मैं स्कूल जाता हूँ / जा रहा हूँ।
+
+93
+00:08:20,407 --> 00:08:25,947
+ये पाँच गलतियाँ याद रखिए, और आपकी इंग्लिश तुरंत बेहतर हो जाएगी।
+
+94
+00:08:27,347 --> 00:08:34,722
+Time for practice! I will show a question, and you get five seconds to answer. Pause the video if you need more time.
+वीडियो रोककर सोचिए।
+
+95
+00:08:35,222 --> 00:08:39,525
+Q1. She ____ playing cricket now.  (is / are / do)
+
+96
+00:08:44,625 --> 00:08:48,031
+The answer is, is. She is playing cricket now.
+वह अभी क्रिकेट खेल रही है।
+
+97
+00:08:48,531 --> 00:08:52,471
+Q2. ____ you like coffee?  (Do / Are / Have)
+
+98
+00:08:57,571 --> 00:09:00,189
+The answer is, do. Do you like coffee?
+क्या तुम्हें कॉफ़ी पसंद है?
+
+99
+00:09:00,689 --> 00:09:05,333
+Q3. They ____ not at home yesterday.  (was / were / did)
+
+100
+00:09:10,433 --> 00:09:14,053
+The answer is, were. They were not at home yesterday.
+वे कल घर पर नहीं थे।
+
+101
+00:09:14,553 --> 00:09:18,983
+Q4. He ____ finished his work.  (have / has / is)
+
+102
+00:09:24,083 --> 00:09:27,426
+The answer is, has. He has finished his work.
+उसने अपना काम पूरा कर लिया है।
+
+103
+00:09:27,926 --> 00:09:32,506
+Q5. I ____ not know the answer.  (do / am / have)
+
+104
+00:09:37,606 --> 00:09:40,949
+The answer is, do. I do not know the answer.
+मुझे जवाब नहीं पता।
+
+105
+00:09:41,449 --> 00:09:45,517
+Q6. Correct it:  “Does she goes to school?”
+
+106
+00:09:51,617 --> 00:09:56,879
+The answer is, Does she go to school? After does, the main verb stays simple.
+क्या वह स्कूल जाती है?
+
+107
+00:09:58,379 --> 00:10:00,954
+Great job! Let us quickly recap.
+
+108
+00:10:01,354 --> 00:10:06,403
+One. An auxiliary verb is a helping verb. It supports the main verb.
+
+109
+00:10:06,753 --> 00:10:09,904
+Two. There are three families. Be, do and have.
+
+110
+00:10:10,254 --> 00:10:16,903
+Three. They do four jobs. They show time, make questions, make negatives, and give short answers.
+
+111
+00:10:17,253 --> 00:10:25,076
+Four. Remember the rules. He, she, it take is, was, has and does. And after does or did, the main verb stays simple.
+
+112
+00:10:25,526 --> 00:10:34,565
+संक्षेप में, auxiliary verbs छोटी हैं, लेकिन इंग्लिश की रीढ़ हैं। इन्हें समझ लिया, तो आधी ग्रामर आसान हो जाती है।
+
+113
+00:10:35,865 --> 00:10:41,277
+If this lesson helped you, please like the video and subscribe to Hindi Commonsense.
+
+114
+00:10:41,627 --> 00:10:49,172
+वीडियो पसंद आया हो तो लाइक करें, चैनल को subscribe करें, और घंटी का बटन दबाना न भूलें।
+
+115
+00:10:49,572 --> 00:10:55,987
+Your homework. Write three sentences in the comments. One with is, one with do, and one with have.
+होमवर्क: कमेंट में तीन वाक्य लिखिए।
+
+116
+00:10:56,387 --> 00:11:03,868
+In the next video, we will learn modal verbs. Can, could, will and would. See you there. Keep learning, keep speaking!
+
+117
+00:11:04,268 --> 00:11:09,061
+मिलते हैं अगले वीडियो में। तब तक, सीखते रहिए, बोलते रहिए!

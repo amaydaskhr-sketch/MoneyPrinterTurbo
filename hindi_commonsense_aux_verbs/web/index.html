@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hindi Commonsense — Auxiliary Verbs</title>
+<style>
+@font-face{font-family:"Poppins";font-weight:400;src:url(../fonts/poppins-400.ttf)}
+@font-face{font-family:"Poppins";font-weight:600;src:url(../fonts/poppins-600.ttf)}
+@font-face{font-family:"Poppins";font-weight:700;src:url(../fonts/poppins-700.ttf)}
+@font-face{font-family:"Poppins";font-weight:800;src:url(../fonts/poppins-800.ttf)}
+@font-face{font-family:"NotoDeva";font-weight:500;src:url(../fonts/noto-sans-deva-500.ttf)}
+@font-face{font-family:"NotoDeva";font-weight:600 800;src:url(../fonts/noto-sans-deva-700.ttf)}
+@font-face{font-family:"Caveat";font-weight:700;src:url(../fonts/caveat-700.ttf)}
+:root{--aux:#FFB020;--main:#2DD4BF;--subj:#7C9CFF;--obj:#A9B8D6;--not:#FF6B8A;--good:#34D399;--bad:#FB7185;--ink:#F8FAFC;--mut:#AEBBDD}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#060A1E}
+body{font-family:"Poppins","NotoDeva","Noto Color Emoji",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden}
+.zoom{position:absolute;inset:0;transform-origin:50% 45%}
+
+/* brand + badge */
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:21px;color:#2A1500;background:linear-gradient(150deg,#FFD166,#FF9F1C);box-shadow:0 6px 20px rgba(255,159,28,.45)}
+.bname{font-weight:700;font-size:21px;letter-spacing:.16em;color:#E8EEFF;opacity:.92}
+.badge{display:flex;align-items:center;gap:14px;padding:9px 22px 9px 10px;border-radius:40px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.16)}
+.badge .num{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#FFD166,#FF9F1C);color:#2A1500;font-weight:800;font-size:19px}
+.badge .bt{font-weight:600;font-size:20px;letter-spacing:.09em;color:#DCE6FF}
+
+/* chips */
+.chip{position:absolute;left:0;top:0;white-space:nowrap;font-weight:800;line-height:1;padding:.30em .60em .34em;border-radius:.40em;border:2px solid rgba(255,255,255,.24);box-shadow:0 16px 44px rgba(0,0,0,.38),inset 0 2px 0 rgba(255,255,255,.22);letter-spacing:.005em}
+.c-subj{background:linear-gradient(160deg,#6C8BFF,#3C55D8);color:#fff}
+.c-aux{background:linear-gradient(160deg,#FFCB52,#F59A0B);color:#2A1500;box-shadow:0 0 38px rgba(255,176,32,.55),0 16px 44px rgba(0,0,0,.38),inset 0 2px 0 rgba(255,255,255,.4)}
+.c-main{background:linear-gradient(160deg,#37E3CD,#0FA899);color:#032B27}
+.c-obj{background:linear-gradient(160deg,#4A5A88,#2D3860);color:#EAF0FF}
+.c-not{background:linear-gradient(160deg,#FF8AA3,#E8456F);color:#fff}
+.c-ghost{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.4);box-shadow:none;color:rgba(255,255,255,.6)}
+.c-good{background:linear-gradient(160deg,#4BE3A8,#10A874);color:#022B1A}
+.c-bad{background:linear-gradient(160deg,#FF8A9A,#E23B5B);color:#fff}
+.c-glass{background:rgba(255,255,255,.1);color:#F1F5FF}
+.tagp{display:inline-block;padding:7px 18px;border-radius:30px;font-weight:700;font-size:22px;letter-spacing:.1em;color:#101636;white-space:nowrap}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.05));border:1.5px solid rgba(255,255,255,.2);border-radius:36px;box-shadow:0 34px 90px rgba(0,0,0,.4)}
+.kicker{font-weight:700;font-size:26px;letter-spacing:.28em;color:#AEBBDD}
+.h1{font-weight:800;font-size:92px;letter-spacing:-.01em;line-height:1.05}
+.h2{font-weight:800;font-size:60px;line-height:1.1}
+.hi{font-family:"NotoDeva","Poppins",sans-serif}
+.dv{font-family:"NotoDeva","Poppins",sans-serif;font-weight:600}
+.aux{color:var(--aux)} .mainc{color:var(--main)} .subjc{color:var(--subj)} .notc{color:var(--not)} .goodc{color:var(--good)} .badc{color:var(--bad)}
+.mean{font-family:"NotoDeva","Poppins",sans-serif;font-weight:600;color:#FFD98A}
+
+/* subtitles */
+.sub{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:1560px;padding:14px 40px 16px;border-radius:26px;background:rgba(6,10,30,.74);border:1.5px solid rgba(255,255,255,.12);box-shadow:0 14px 50px rgba(0,0,0,.4);text-align:center}
+.sl{line-height:1.32}
+.sl.en{font-weight:600;font-size:40px;color:#fff}
+.sl.hi{font-family:"NotoDeva","Poppins",sans-serif;font-weight:600;font-size:40px;color:#FFD98A}
+.sl.m{font-family:"NotoDeva","Poppins",sans-serif;font-weight:600;font-size:34px;color:#FFD98A;opacity:.95}
+.sl.m::before{content:"हिंदी";display:inline-block;margin-right:14px;padding:1px 12px;border-radius:12px;font-size:20px;background:#FFB020;color:#2A1500;vertical-align:middle;position:relative;top:-2px}
+
+/* chat bubbles */
+.bubble{position:absolute;padding:20px 32px 18px;border-radius:30px;max-width:900px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.bubble .en{font-weight:700;font-size:44px;line-height:1.2}
+.bubble .hm{font-family:"NotoDeva","Poppins",sans-serif;font-weight:600;font-size:28px;margin-top:8px;opacity:.9}
+.bl{background:linear-gradient(160deg,#EEF2FF,#D8E1FF);color:#17204A;border-bottom-left-radius:8px}
+.br{background:linear-gradient(160deg,#3B63FF,#2A44C9);color:#fff;border-bottom-right-radius:8px}
+.hl{background:linear-gradient(180deg,transparent 58%,rgba(255,176,32,.9) 58%);padding:0 4px;border-radius:4px;color:inherit}
+.br .hl{background:linear-gradient(180deg,transparent 58%,rgba(255,176,32,.85) 58%)}
+.avatar{position:absolute;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;border:3px solid rgba(255,255,255,.4);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.num-dot{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:30px;color:#2A1500;background:linear-gradient(150deg,#FFD166,#FF9F1C)}
+.ico{display:inline-flex;align-items:center;justify-content:center}
+.ico svg{fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script src="lib/gsap.min.js"></script>
+<script src="icons.js"></script>
+<script src="timeline.js"></script>
+<script src="engine.js"></script>
+<script src="s1.js"></script>
+<script src="s2.js"></script>
+<script src="s3.js"></script>
+<script>
+(async () => {
+  await Promise.all([
+    document.fonts.load('800 80px Poppins'), document.fonts.load('700 40px Poppins'), document.fonts.load('600 40px Poppins'),
+    document.fonts.load('400 40px Poppins'), document.fonts.load('600 40px NotoDeva'), document.fonts.load('500 40px NotoDeva'),
+    document.fonts.load('700 40px Caveat'), document.fonts.load('80px "Noto Color Emoji"'),
+  ]);
+  await document.fonts.ready;
+  SCENE_BUILDERS.forEach((f) => f());
+  window.__seek = (t) => { tl.time(t, false); };
+  window.__sfx = SFX;
+  window.__duration = TLN.duration;
+  window.READY = true;
+})();
+</script>
+</body>
+</html>
